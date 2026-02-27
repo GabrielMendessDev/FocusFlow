@@ -52,8 +52,8 @@ Nenhuma dependência externa. Nenhum framework. Nenhum bundler.
 3. Pronto — não precisa de servidor
 
 ```bash
-git clone https://github.com/seu-usuario/focus-produtividade.git
-cd focus-produtividade
+git clone https://github.com/GabrielMendessDev/FocusFlow
+cd FocusFlow
 # abra index.html no navegador
 ```
 
